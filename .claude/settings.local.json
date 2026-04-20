@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(netstat -ano)",
+      "Bash(taskkill /PID 14188 /F)",
+      "Bash(cmd /c \"taskkill /PID 14188 /F\")",
+      "Bash(gh auth:*)",
+      "Bash(git config:*)",
+      "Bash(curl --version)"
+    ]
+  }
+}
