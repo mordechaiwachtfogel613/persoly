@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useToast } from "@/hooks/use-toast";
 
-const ADMIN_PASSWORD = "persoly2024";
+const ADMIN_PASSWORD = "A089557176";
 
 interface Submission {
   email: string;
